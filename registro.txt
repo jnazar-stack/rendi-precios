@@ -2,8 +2,8 @@ huevo      lider    bloqueado        0 leídos   —
    lider: lectura no disponible; no se harán más consultas hoy
 huevo      unimarc  ok              41 leídos   eq $6,990 Huevos fundo rio alegre mediano blanco 30 un  | eco $6,990 Huevos fundo rio alegre mediano bla
 huevo      jumbo    ok              10 leídos   eq $8,290 Huevos Santa Marta Grandes Color 30 un. | eco $8,290 Huevos Santa Marta Grandes Color 30
-   sisa huevo: +31 buscando 'huevos'
-huevo      sisa     ok              32 leídos   eq $6,900 Huevos Medianos Santa Marta 30 un. | eco $6,900 Huevos Medianos Santa Marta 30 un.
+   sisa huevo: +30 buscando 'huevos'
+huevo      sisa     ok              31 leídos   eq $6,900 Huevos Medianos Santa Marta 30 un. | eco $6,900 Huevos Medianos Santa Marta 30 un.
 huevo      alvi     ok             100 leídos   eq $8,750 Huevos Fundo Rio Alegre grande blanco 12 un | eco $8,750 Huevos Fundo Rio Alegre grande blan
 leche      unimarc  ok              35 leídos   eq $990 Leche descremada colun 1 l Colun | eco $990 Leche descremada colun 1 l Colun
 leche      jumbo    ok              29 leídos   eq $1,080 Leche Colun Descremada 1 L | eco $980 Leche Loncoleche Descremada 1 L
@@ -22,104 +22,84 @@ pechuga    sisa     ok              17 leídos   eq $7,320 Pechuga de Pollo Desh
 pechuga    alvi     ok              12 leídos   eq $5,425 Pechuga de pollo deshuesada Fundo Río Alegre  | eco $5,425 Pechuga de pollo deshuesada Fundo R
 trutro     unimarc  ok               8 leídos   eq $2,795 Trutro entero de pollo fundo río alegre conge | eco $2,795 Trutro entero de pollo fundo río al
 trutro     jumbo    ok               9 leídos   eq $3,195 Trutro Entero de Pollo Super Pollo 2 kg | eco $3,195 Trutro Entero de Pollo Super Pollo 
-trutro     sisa     ok               6 leídos   eq $3,990 Trutro Corto de Pollo Sin Marinar Congelado M | eco $3,990 Trutro Corto de Pollo Sin Marinar C
+trutro     sisa     ok               5 leídos   eq $3,990 Trutro Largo de Pollo Sin Marinar Congelado M | eco $3,990 Trutro Largo de Pollo Sin Marinar C
 trutro     alvi     ok             100 leídos   eq $3,850 Trutro largo de pollo Fundo Río Alegre congel | eco $3,850 Trutro largo de pollo Fundo Río Ale
 molida     unimarc  ok              29 leídos   eq $3,380 Carne molida vacuno fundo sur 250 gr Fundo Su | eco $3,380 Carne molida vacuno fundo sur 250 g
 molida     jumbo    ok              21 leídos   eq $5,890 Molida Fiesta ATM 500 g | eco $5,890 Molida Fiesta ATM 500 g
 molida     sisa     ok               7 leídos   eq $5,980 Carne Molida Vacuno 10% Grasa 250 gr | eco $5,980 Carne Molida Vacuno 10% Grasa 250 g
 molida     alvi     ok              12 leídos   eq $2,840 Carne molida vacuno 250Gr | eco $2,840 Carne molida vacuno 250Gr
-atun       unimarc  ok               6 leídos   eq $1,990 Atún lomito van camp's en agua 142 g neto - 9 | eco $950 Atún lomitos en agua merkat 140 g n
-   sin calce en jumbo para atun; leídos: Atún Lomitos en Agua 91 g drenado, 140 g $1,290 · Atún Lomitos en Agua 92 g drenado, 142 g $1,490 · Atún Lomitos en Agua 104 g drenado, 160  $1,208 (sin stock) · Atún Lomitos en Agua 91 g drenado, 140 g $1,990 · Atún Lomitos en Agua 220 g drenado, 340  $3,080 · Atún Lomito en Agua Máxima 91 g Drenado $1,000 · Atún Lomitos en Agua 91 g drenado, 140 g $1,490 · Atún Lomitos en Agua Reducido en Sodio 9 $1,990
+atun       unimarc  timeout          0 leídos   —
+   unimarc: lectura no disponible; no se harán más consultas hoy
+   sin calce en jumbo para atun; leídos: Atún Lomitos en Agua 91 g drenado, 140 g $1,290 · Atún Lomitos en Agua 92 g drenado, 142 g $1,490 · Atún Lomitos en Agua 104 g drenado, 160  $1,208 (sin stock) · Atún Lomitos en Agua 91 g drenado, 140 g $1,990 · Atún Lomito en Agua Máxima 91 g Drenado $1,000 · Atún Lomitos en Agua 220 g drenado, 340  $3,080 · Atún Lomitos en Agua 91 g drenado, 140 g $1,490 · Atún Lomitos en Agua Reducido en Sodio 9 $1,990
 atun       jumbo    ok              16 leídos   —
 atun       sisa     ok              12 leídos   eq $1,352 Atún Lomitos en Agua 104 g drenado, 160 g net | eco $1,352 Atún Lomitos en Agua 104 g drenado,
 atun       alvi     ok              12 leídos   eq $890 Atún lomito en agua contenido neto 140G Conte | eco $890 Atún lomito en agua contenido neto 
-salmon     unimarc  ok               5 leídos   eq $10,150 Filete de salmón atlántico aqua chile con pie | eco $10,150 Filete de salmón atlántico aqua chi
 salmon     jumbo    ok               9 leídos   eq $11,990 Salmón Filete Aqua 500 g | eco $10,590 Filete de Salmón Cuisine & Co Conge
 salmon     sisa     ok               5 leídos   eq $4,988 Varita de Salmón Cuisine & Co 400 g | eco $4,988 Varita de Salmón Cuisine & Co 400 g
 salmon     alvi     ok             100 leídos   eq $6,490 Salmón en trozos Azul Profundo 500 g Salmón e | eco $6,490 Salmón en trozos Azul Profundo 500 
-lentejas   unimarc  ok              20 leídos   eq $2,590 Lentejas 6mm los granos 1kg Los Granos | eco $2,490 Lentejas nuestra cocina g2 5mm 1 kg
 lentejas   jumbo    ok              11 leídos   eq $2,490 Lentejas 6 mm Máxima 1 kg | eco $2,490 Lentejas 6 mm Máxima 1 kg
 lentejas   sisa     ok              11 leídos   eq $2,830 Lentejas 6 mm Máxima 1 kg | eco $2,690 Lentejas 5 mm Cuisine & Co 1 kg
 lentejas   alvi     ok               6 leídos   eq $3,090 Lentejas 5mm Bonanza 1 Kg | eco $3,090 Lentejas 5mm Bonanza 1 Kg
-porotos    unimarc  ok              30 leídos   eq $2,390 Porotos negro los granos 1kg Los Granos | eco $2,390 Porotos negros nuestra cocina 1 kg 
 porotos    jumbo    ok              12 leídos   eq $2,890 Porotos Hallados Banquete 1 kg | eco $1,990 Porotos Negros Cuisine & Co 1 kg
-porotos    sisa     http 502         0 leídos   —
+porotos    sisa     ok              11 leídos   eq $3,170 Porotos Hallados Coliseo 1 kg | eco $2,200 Porotos Negros Cuisine & Co 1 kg
 porotos    alvi     ok              16 leídos   eq $2,660 Porotos negro Bonanza 1 Kg Porotos negro | eco $2,660 Porotos negro Bonanza 1 Kg Porotos 
-garbanzos  unimarc  ok              21 leídos   eq $2,690 Garbanzos sin piel los granos 1kg Los Granos | eco $2,490 Garbanzos merkat sin piel 1 kg Merk
 garbanzos  jumbo    ok               7 leídos   eq $2,990 Garbanzos Pelados 1 kg | eco $2,990 Garbanzos Pelados 1 kg
-garbanzos  sisa     ok               6 leídos   eq $2,890 Garbanzos Pelados 1 kg | eco $2,890 Garbanzos Pelados 1 kg
+garbanzos  sisa     ok               7 leídos   eq $2,890 Garbanzos Pelados 1 kg | eco $2,890 Garbanzos Pelados 1 kg
 garbanzos  alvi     ok               6 leídos   eq $3,070 Garbanzos sin piel Bonanza 1 Kg Garbanzos sin | eco $2,930 Garbanzos Nuestra Cocina sin piel b
-avena      unimarc  ok               5 leídos   eq $2,000 Avena tradicional oso 500 gr Oso | eco $2,000 Avena tradicional oso 500 gr Oso
 avena      jumbo    ok              14 leídos   eq $2,857 Avena Vivo Tradicional 700 g | eco $2,857 Avena Vivo Tradicional 700 g
 avena      sisa     ok               7 leídos   eq $4,071 Avena Quaker Tradicional 700 g | eco $3,000 Avena Tradicional Cuisine & Co 750 
 avena      alvi     ok               6 leídos   eq $2,814 Avena tradicional caja | eco $2,814 Avena tradicional caja
-arroz      unimarc  ok               7 leídos   eq $1,950 Arroz tucapel blue bonnet g2 1 kg Tucapel | eco $990 Arroz merkat largo delgado grado 2 
    jumbo arroz: +16 buscando 'arroz grado kg'
 arroz      jumbo    ok              25 leídos   eq $1,890 Arroz Grado 2 Tucapel Blue Grano Largo y Delg | eco $1,390 Arroz Grado 2 Cuisine & Co Grano La
-arroz      sisa     ok              10 leídos   eq $2,000 Arroz Grado 2 Tucapel Gran Selección Grano La | eco $950 Arroz Grado 2 Máxima Grano Largo An
+arroz      sisa     ok              11 leídos   eq $1,900 Arroz Grado 2 Tucapel Blue Grano Largo y Delg | eco $950 Arroz Grado 2 Máxima Grano Largo An
 arroz      alvi     ok               2 leídos   eq $890 Arroz Merkat largo delgado grado 2 1 Kg Arroz | eco $890 Arroz Merkat largo delgado grado 2 
-fideos     unimarc  ok              13 leídos   eq $1,050 Pasta spaghetti n° 5 carozzi 400 g Carozzi | eco $520 Pasta spaghetti n°5 merkat 400 g Me
 fideos     jumbo    ok              23 leídos   eq $550 Spaghetti N° 5 Máxima 400 g | eco $550 Spaghetti N° 5 Máxima 400 g
-fideos     sisa     ok              14 leídos   eq $770 Pasta Coliseo Spaghetti Speciale 400 g | eco $770 Pasta Coliseo Spaghetti Speciale 40
+fideos     sisa     ok              15 leídos   eq $530 Spaghetti N° 5 Máxima 400 g | eco $530 Spaghetti N° 5 Máxima 400 g
 fideos     alvi     ok              18 leídos   eq $610 Pasta spaghetti N°5 Aconcagua 400 g Pasta spa | eco $470 Pasta spaghetti N°5 Merkat 400 g Pa
-quinoa     unimarc  ok               9 leídos   eq $3,345 Quínoa blanca granel 200 g Frutas Y Verduras | eco $3,345 Quínoa blanca granel 200 g Frutas Y
 quinoa     jumbo    ok              18 leídos   eq $4,990 Quinoa Alun Sin Gluten 500 g | eco $3,580 Quinoa Natural Cuisine & Co 250 g
-   sisa quinoa: +39 de la página 2
-quinoa     sisa     ok              79 leídos   eq $4,316 Quinoa Banquete 250 g | eco $3,780 Quinoa Natural Cuisine & Co 250 g
+   sisa quinoa: +40 de la página 2
+quinoa     sisa     ok              80 leídos   eq $5,542 Quinoa Lavada Mi Tierra 600 g | eco $3,780 Quinoa Natural Cuisine & Co 250 g
    sin calce en alvi para quinoa; leídos: Mermelada guinda $5,090 · Mermelada Watts guinda doypack 1 Kg Merm $3,530 · Chocolate relleno guinda $1,590 · Jalea guinda pote $370 · Jalea Soprole sabor guinda pote 110 g Ja $270 · Jalea guinda Colun 100gr $280 · Mermelada guinda $5,090 · Mermelada Watts guinda doypack 1 Kg Merm $3,530
 quinoa     alvi     ok              12 leídos   —
-pan        unimarc  ok              31 leídos   eq $1,714 Pan de molde pierre integral xl 700 g Pan Pie | eco $1,714 Pan de molde pierre integral xl 700
    jumbo pan: +21 de la página 2
-pan        jumbo    ok              61 leídos   eq $1,620 Pan Pierre Integral XL 700 g | eco $1,620 Pan Pierre Integral XL 700 g
+pan        jumbo    ok              61 leídos   eq $1,940 Pan Molde Castaño Integral XL 770 g | eco $1,940 Pan Molde Castaño Integral XL 770 g
    sisa pan: +6 de la página 2
 pan        sisa     ok              46 leídos   eq $1,534 Pan Pierre Integral XL 700 g | eco $1,534 Pan Pierre Integral XL 700 g
 pan        alvi     ok              14 leídos   eq $2,040 Pan molde Amada Masa integral XL 750 g | eco $2,040 Pan molde Amada Masa integral XL 75
-aceite     unimarc  ok               7 leídos   eq $2,835 Aceite belmont vegetal con canola 1 l Belmont | eco $1,690 Aceite merkat vegetal 900 ml Merkat
 aceite     jumbo    ok              16 leídos   eq $2,421 Aceite Vegetal Belmont 1 L | eco $1,690 Aceite Vegetal 900 ml
-aceite     sisa     ok               6 leídos   eq $2,025 Aceite Vegetal Belmont 1 L | eco $1,790 Aceite Vegetal Coliseo 900 cc
+aceite     sisa     ok               6 leídos   eq $2,025 Aceite Vegetal Belmont 1 L | eco $1,650 Aceite Vegetal 900 ml
 aceite     alvi     ok             100 leídos   eq $2,529 Aceite Belmont vegetal con canola 1 L Aceite  | eco $1,690 Aceite Merkat vegetal 900 ml Aceite
-oliva      unimarc  ok              21 leídos   eq $6,458 Aceite de oliva olivo de plata extra virgen 5 | eco $6,431 Aceite de oliva nuestra cocina extr
 oliva      jumbo    ok              25 leídos   eq $4,745 Aceite de Oliva Extra Virgen Bacio 500 ml | eco $4,745 Aceite de Oliva Extra Virgen Bacio 
    sisa oliva: +32 buscando 'aceite de oliva'
 oliva      sisa     ok              40 leídos   eq $6,339 Aceite de Oliva Giada 500 ml | eco $6,339 Aceite de Oliva Giada 500 ml
 oliva      alvi     ok               6 leídos   eq $6,670 Aceite de oliva Banquete extra virgen 500 ml  | eco $6,670 Aceite de oliva Banquete extra virg
-mani       unimarc  ok              50 leídos   eq $2,327 Mantequilla de maní american classic creamy 5 | eco $2,327 Mantequilla de maní american classi
 mani       jumbo    ok              17 leídos   eq $2,587 Pasta de Maní Natural King 485 g | eco $2,441 Mantequilla de Maní Cuisine & Co Am
 mani       sisa     ok              12 leídos   eq $2,905 Mantequilla de Maní Crunchy King 350 g | eco $2,033 Pasta de Maní Cuisine & Co 500 g
 mani       alvi     ok               4 leídos   eq $2,543 Mantequilla de maní Tento crunchy pote 500 gr | eco $2,543 Mantequilla de maní Tento crunchy p
-nueces     unimarc  ok               5 leídos   eq $5,498 Nuez mariposa blanca 100gr Frutas Y Verduras | eco $5,498 Nuez mariposa blanca 100gr Frutas Y
 nueces     jumbo    ok              16 leídos   eq $5,612 Nueces Trozos 200 g | eco $5,612 Nueces Trozos 200 g
 nueces     sisa     ok               6 leídos   eq $6,112 Nuez Mariposa 200 g | eco $6,112 Nuez Mariposa 200 g
    sin calce en alvi para nueces; leídos: Pasta mariposas Lucchetti 250 g Pasta ma $670 · Pasta mariposas Carozzi 250 g Pasta mari $840 · Helado Trendy lúcuma nuez y vainilla 1.8 $5,050 · Yoghurt Gold lúcuma y nuez 165 g Yoghurt $710 · Pan de molde calabaza nuez con masa madr $2,890 · Nuez moscada Nuestra Cocina molida 5 g $410 · Pasta mariposas Lucchetti 250 g Pasta ma $670 · Pasta mariposas Carozzi 250 g Pasta mari $840
 nueces     alvi     ok              12 leídos   —
-   (granel: precio de lista $3,590, precio por kg informado: None)
-papas      unimarc  ok               3 leídos   eq $3,590 Papas pequeñas malla 2 kg Frutas Y Verduras | eco $3,590 Papas pequeñas malla 2 kg Frutas Y 
    (granel: precio de lista $3,590, precio por kg informado: (1795.0, 'kg'))
 papas      jumbo    ok               6 leídos   eq $3,590 Papas Souflé Malla 2 kg | eco $3,590 Papas Souflé Malla 2 kg
    (granel: precio de lista $3,950, precio por kg informado: (1975.0, 'kg'))
 papas      sisa     ok               6 leídos   eq $3,950 Papa Malla 2 kg | eco $3,950 Papa Malla 2 kg
    (granel: precio de lista $3,950, precio por kg informado: None)
 papas      alvi     ok               2 leídos   eq $3,950 Papas malla 2 Kg | eco $3,950 Papas malla 2 Kg
-   (granel: precio de lista $745, precio por kg informado: None)
-platano    unimarc  ok              16 leídos   eq $1,490 Plátano granel 500 g Frutas Y Verduras | eco $1,490 Plátano granel 500 g Frutas Y Verdu
    (granel: precio de lista $1,490, precio por kg informado: (1490.0, 'kg'))
 platano    jumbo    ok              19 leídos   eq $1,490 Plátano Extra Granel (5 a 6 un. Aprox) | eco $1,490 Plátano Extra Granel (5 a 6 un. Apr
    (granel: precio de lista $1,490, precio por kg informado: (1490.0, 'kg'))
 platano    sisa     ok              14 leídos   eq $1,490 Plátano Extra Granel (5 a 6 un. Aprox) | eco $1,490 Plátano Extra Granel (5 a 6 un. Apr
    (granel: precio de lista $675, precio por kg informado: None)
 platano    alvi     ok              24 leídos   eq $1,350 Plátano granel 500 g | eco $1,350 Plátano granel 500 g
-   (granel: precio de lista $2,190, precio por kg informado: None)
-manzana    unimarc  ok              50 leídos   eq $2,190 Manzana royal gala bolsa 1 kg Guardian | eco $2,190 Manzana royal gala bolsa 1 kg Guard
    jumbo manzana: +40 de la página 2
    (granel: precio de lista $2,290, precio por kg informado: (2290.0, 'kg'))
 manzana    jumbo    ok              80 leídos   eq $2,290 Manzana Pink Lady Bolsa 1 kg | eco $2,290 Manzana Pink Lady Bolsa 1 kg
-   sisa manzana: +38 de la página 2
+   sisa manzana: +39 de la página 2
    (granel: precio de lista $2,190, precio por kg informado: (2190.0, 'kg'))
-manzana    sisa     ok              77 leídos   eq $2,190 Manzana Jazz Export 1 kg | eco $2,190 Manzana Jazz Export 1 kg
+manzana    sisa     ok              79 leídos   eq $2,190 Manzana Jazz Export 1 kg | eco $2,190 Manzana Jazz Export 1 kg
    (granel: precio de lista $1,225, precio por kg informado: None)
 manzana    alvi     ok              94 leídos   eq $2,450 Manzana verde granel 500 g | eco $2,450 Manzana verde granel 500 g
-   (granel: precio de lista $2,090, precio por kg informado: None)
-tomate     unimarc  ok              50 leídos   eq $2,090 Tomate malla 1 kg Frutas Y Verduras | eco $2,090 Tomate malla 1 kg Frutas Y Verduras
    (granel: precio de lista $1,025, precio por kg informado: (2050.0, 'kg'))
 tomate     jumbo    ok              37 leídos   eq $2,050 Tomate Larga Vida Granel (1 a 2 un. Aprox) | eco $2,050 Tomate Larga Vida Granel (1 a 2 un.
    sisa tomate: +3 de la página 2
@@ -127,33 +107,25 @@ tomate     jumbo    ok              37 leídos   eq $2,050 Tomate Larga Vida Gra
 tomate     sisa     ok              43 leídos   eq $2,090 Tomate Larga Vida Granel (1 a 2 un. Aprox) | eco $2,090 Tomate Larga Vida Granel (1 a 2 un.
    (granel: precio de lista $1,950, precio por kg informado: None)
 tomate     alvi     ok              82 leídos   eq $1,950 Tomate malla 1 Kg | eco $1,950 Tomate malla 1 Kg
-lechuga    unimarc  ok              12 leídos   eq $1,225 Lechuga española hidropónica 1 un Frutas Y Ve | eco $1,225 Lechuga española hidropónica 1 un F
-   jumbo lechuga: +21 de la página 2
-lechuga    jumbo    ok              61 leídos   eq $1,330 Lechuga Francesa 1 un. | eco $1,330 Lechuga Francesa 1 un.
-lechuga    sisa     ok              11 leídos   eq $1,345 Lechuga Escarola Bandeja 2 un. | eco $1,345 Lechuga Escarola Bandeja 2 un.
+   jumbo lechuga: +22 de la página 2
+lechuga    jumbo    ok              62 leídos   eq $1,250 Lechuga Española 1 un. | eco $1,250 Lechuga Española 1 un.
+lechuga    sisa     ok              10 leídos   eq $1,345 Lechuga Escarola Bandeja 2 un. | eco $1,345 Lechuga Escarola Bandeja 2 un.
 lechuga    alvi     ok               6 leídos   eq $1,290 Lechuga costina nacional 1 un | eco $1,290 Lechuga costina nacional 1 un
-   (granel: precio de lista $1,590, precio por kg informado: None)
-zanahoria  unimarc  ok              49 leídos   eq $1,590 Zanahoria bolsa 1 kg Frutas Y Verduras | eco $1,590 Zanahoria bolsa 1 kg Frutas Y Verdu
    (granel: precio de lista $1,590, precio por kg informado: (1590.0, 'kg'))
-zanahoria  jumbo    ok              10 leídos   eq $1,590 Zanahoria Bolsa 1 kg | eco $1,590 Zanahoria Bolsa 1 kg
+zanahoria  jumbo    ok               9 leídos   eq $1,590 Zanahoria Bolsa 1 kg | eco $1,590 Zanahoria Bolsa 1 kg
    (granel: precio de lista $1,590, precio por kg informado: (1590.0, 'kg'))
 zanahoria  sisa     ok               4 leídos   eq $1,590 Zanahoria Bolsa 1 kg | eco $1,590 Zanahoria Bolsa 1 kg
    (granel: precio de lista $1,450, precio por kg informado: None)
 zanahoria  alvi     ok               8 leídos   eq $1,450 Zanahoria bolsa 1 Kg | eco $1,450 Zanahoria bolsa 1 Kg
-brocoli    unimarc  ok               2 leídos   eq $1,590 Brócoli nacional 1 un Frutas Y Verduras | eco $1,590 Brócoli nacional 1 un Frutas Y Verd
-brocoli    jumbo    ok               4 leídos   eq $1,590 Brócolini Púrpura 1 un. | eco $1,590 Brócolini Púrpura 1 un.
-brocoli    sisa     ok               7 leídos   eq $1,490 Brócoli Films 1 un. | eco $1,490 Brócoli Films 1 un.
+brocoli    jumbo    ok               3 leídos   eq $1,590 Brócolini Púrpura 1 un. | eco $1,590 Brócolini Púrpura 1 un.
+brocoli    sisa     ok               6 leídos   eq $1,490 Brócoli Films 1 un. | eco $1,490 Brócoli Films 1 un.
 brocoli    alvi     ok               2 leídos   eq $1,550 Brócoli nacional 1 un | eco $1,550 Brócoli nacional 1 un
-   (granel: precio de lista $2,090, precio por kg informado: None)
-cebolla    unimarc  ok              44 leídos   eq $2,090 Cebolla malla 1 kg Frutas Y Verduras | eco $2,090 Cebolla malla 1 kg Frutas Y Verdura
    (granel: precio de lista $995, precio por kg informado: (1990.0, 'kg'))
 cebolla    jumbo    ok              27 leídos   eq $1,990 Cebolla Granel (1 a 2 un. Aprox) | eco $1,990 Cebolla Granel (1 a 2 un. Aprox)
    (granel: precio de lista $975, precio por kg informado: (1950.0, 'kg'))
 cebolla    sisa     ok              11 leídos   eq $1,950 Cebolla Granel (1 a 2 un. Aprox) | eco $1,950 Cebolla Granel (1 a 2 un. Aprox)
    (granel: precio de lista $925, precio por kg informado: None)
 cebolla    alvi     ok              26 leídos   eq $1,850 Cebollas granel 500 g | eco $1,850 Cebollas granel 500 g
-   (granel: precio de lista $3,500, precio por kg informado: None)
-palta      unimarc  ok               5 leídos   eq $3,500 Palta hass malla 1 kg Frutas Y Verduras | eco $3,500 Palta hass malla 1 kg Frutas Y Verd
    (granel: precio de lista $3,550, precio por kg informado: (3550.0, 'kg'))
 palta      jumbo    ok               5 leídos   eq $3,550 Palta Hass Malla 1 kg | eco $3,550 Palta Hass Malla 1 kg
    (granel: precio de lista $3,590, precio por kg informado: (3590.0, 'kg'))
