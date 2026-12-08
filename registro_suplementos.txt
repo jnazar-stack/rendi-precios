@@ -1,4 +1,4 @@
-Suplementos 2026-12-07 21:20
+Suplementos 2026-12-08 19:25
   Allnutrition: página 1, 11 suplementos hasta ahora
   Allnutrition: página 2, 67 suplementos hasta ahora
   Allnutrition: página 3, 105 suplementos hasta ahora
@@ -11,5 +11,5 @@ Suplementos 2026-12-07 21:20
   Supletech: página 3, 418 suplementos hasta ahora
   Allnutrition: ok, 860 productos
   Supletech: ok, 418 productos
-  Jumbo: ok, 74 productos
-  Lider: bloqueado, 0 productos
+  Jumbo: ok, 72 productos
+  Lider: ok, 191 productos
