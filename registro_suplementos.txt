@@ -1,15 +1,14 @@
-Suplementos 2026-12-09 22:23
-  Allnutrition: página 1, 29 suplementos hasta ahora
-  Allnutrition: página 2, 85 suplementos hasta ahora
-  Allnutrition: página 3, 119 suplementos hasta ahora
-  Allnutrition: página 4, 289 suplementos hasta ahora
-  Allnutrition: página 5, 481 suplementos hasta ahora
+Suplementos 2026-12-11 00:51
+  Allnutrition: página 1, 17 suplementos hasta ahora
+  Allnutrition: página 2, 73 suplementos hasta ahora
+  Allnutrition: página 3, 117 suplementos hasta ahora
+  Allnutrition: página 4, 281 suplementos hasta ahora
+  Allnutrition: página 5, 473 suplementos hasta ahora
   Allnutrition: página 6, 614 suplementos hasta ahora
-  Allnutrition: página 7, 878 suplementos hasta ahora
-  Supletech: página 1, 183 suplementos hasta ahora
-  Supletech: página 2, 414 suplementos hasta ahora
-  Supletech: página 3, 418 suplementos hasta ahora
-  Allnutrition: ok, 878 productos
-  Supletech: ok, 418 productos
-  Jumbo: ok, 74 productos
+  Allnutrition: página 7, 866 suplementos hasta ahora
+  Supletech: https://www.supletech.cl no es Shopify (http 0); plataforma detectada: None (http 0)
+  Supletech: https://supletech.cl no es Shopify (http 0); plataforma detectada: None (http 0)
+  Allnutrition: ok, 866 productos
+  Supletech: sin tienda, 0 productos
+  Jumbo: ok, 73 productos
   Lider: ok, 191 productos
