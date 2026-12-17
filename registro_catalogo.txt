@@ -1,166 +1,166 @@
 Lider: 20143 páginas de categoría públicas en su mapa del sitio
-leche descremada                107 registros
-leche semidescremada            278 registros
-leche entera                    405 registros
+leche descremada                128 registros
+leche semidescremada            299 registros
+leche entera                    426 registros
    lider: pidió verificación; no se consulta más hoy
-leche sin lactosa               527 registros
-leche en polvo                  669 registros
-leche cultivada                 735 registros
-yogurt natural                  840 registros
-yogurt griego                   928 registros
-yogurt proteina                1019 registros
-yoghurt batido                 1167 registros
-huevos                         1311 registros
-queso gauda                    1422 registros
-queso mantecoso                1570 registros
-queso fresco                   1634 registros
-quesillo                       1688 registros
-queso parmesano                1748 registros
-queso crema                    1822 registros
-queso laminado                 2015 registros
-mantequilla                    2172 registros
-margarina                      2295 registros
-crema de leche                 2413 registros
-manjar                         2591 registros
-postre                         2772 registros
-leche chocolatada              2920 registros
-pechuga de pollo               3014 registros
-trutro de pollo                3075 registros
-pollo entero                   3113 registros
-alitas de pollo                3153 registros
-filetitos de pollo             3235 registros
-carne molida                   3315 registros
-posta negra                    3329 registros
-lomo vetado                    3442 registros
-lomo liso                      3555 registros
-asiento                        3665 registros
-sobrecostilla                  3671 registros
-plateada                       3746 registros
-punta de ganso                 3759 registros
-carne para guisar              3915 registros
-chuleta de cerdo               3934 registros
-lomo de cerdo                  3977 registros
-costillar de cerdo             4006 registros
-pavo                           4087 registros
-pechuga de pavo                4153 registros
-hamburguesa                    4327 registros
-vienesas                       4459 registros
-longaniza                      4555 registros
-chorizo                        4665 registros
-jamon de pavo                  4700 registros
-jamon de cerdo                 4756 registros
-salame                         4852 registros
-tocino                         4932 registros
-salmon                         5047 registros
-merluza                        5116 registros
-reineta                        5168 registros
-atun                           5314 registros
-jurel                          5331 registros
-sardinas                       5349 registros
-camarones                      5436 registros
-choritos                       5487 registros
-arroz                          5665 registros
-fideos                         5825 registros
-spaghetti                      5892 registros
-tallarines                     5991 registros
-lentejas                       6058 registros
-porotos                        6189 registros
-garbanzos                      6245 registros
-arvejas partidas               6266 registros
-quinoa                         6323 registros
-avena                          6506 registros
-harina                         6651 registros
-azucar                         6846 registros
-endulzante                     7004 registros
-sal                            7200 registros
-aceite vegetal                 7253 registros
-aceite de oliva                7360 registros
-vinagre                        7454 registros
-salsa de tomate                7606 registros
-pure de tomate                 7618 registros
-mayonesa                       7783 registros
-ketchup                        7912 registros
-mostaza                        8021 registros
-caldo                          8170 registros
-sopa                           8348 registros
-cereal                         8536 registros
-granola                        8648 registros
-mantequilla de mani            8727 registros
-mermelada                      8903 registros
-miel                           9038 registros
-cafe                           9226 registros
-te                             9410 registros
-chocolate                      9612 registros
-galletas                       9805 registros
-pan de molde                   9957 registros
-pan integral                  10093 registros
-tortillas                     10226 registros
-pan pita                      10293 registros
-tostadas                      10360 registros
-galletas de arroz             10460 registros
-choclo                        10562 registros
-palmitos                      10618 registros
-aceitunas                     10722 registros
-champiñones en conserva       10809 registros
-duraznos en conserva          10989 registros
-salsa de soya                 11106 registros
-especias                      11218 registros
-polvo de hornear              11293 registros
-levadura                      11343 registros
-verduras congeladas           11551 registros
-papas prefritas               11625 registros
-frutillas congeladas          11681 registros
-pizza                         11808 registros
-empanadas                     11900 registros
-nuggets                       12013 registros
-helado                        12217 registros
-platano                       12288 registros
-manzana                       12482 registros
-naranja                       12676 registros
-mandarina                     12695 registros
-limon                         12852 registros
-palta                         12874 registros
-tomate                        13041 registros
-lechuga                       13088 registros
-zanahoria                     13150 registros
-cebolla                       13232 registros
-papa                          13427 registros
-brocoli                       13436 registros
-coliflor                      13444 registros
-zapallo italiano              13448 registros
-pimenton                      13529 registros
-pepino                        13548 registros
-espinaca                      13602 registros
-ajo                           13683 registros
-champiñon                     13772 registros
-frutilla                      13976 registros
-uva                           14033 registros
-pera                          14108 registros
-kiwi                          14133 registros
-pina                          14327 registros
-melon                         14347 registros
-betarraga                     14374 registros
-apio                          14392 registros
-repollo                       14415 registros
-camote                        14442 registros
-zapallo                       14504 registros
-nueces                        14590 registros
-almendras                     14759 registros
-mani                          14937 registros
-pasas                         15007 registros
-frutos secos                  15126 registros
-barra de cereal               15246 registros
-barra de proteina             15332 registros
-semillas de chia              15437 registros
-agua mineral                  15538 registros
-agua con gas                  15630 registros
-jugo                          15831 registros
-nectar                        16008 registros
-bebida zero                   16128 registros
-leche de almendras            16258 registros
-bebida de avena               16299 registros
-proteina whey                 16422 registros
-creatina                      16457 registros
-Páginas de producto Jumbo/Santa Isabel: 16 leídas hoy (11 con tabla nutricional); EAN conocidos 3728, tablas conocidas 2959
+leche sin lactosa               549 registros
+leche en polvo                  691 registros
+leche cultivada                 758 registros
+yogurt natural                  864 registros
+yogurt griego                   951 registros
+yogurt proteina                1043 registros
+yoghurt batido                 1189 registros
+huevos                         1333 registros
+queso gauda                    1444 registros
+queso mantecoso                1591 registros
+queso fresco                   1656 registros
+quesillo                       1711 registros
+queso parmesano                1771 registros
+queso crema                    1845 registros
+queso laminado                 2038 registros
+mantequilla                    2195 registros
+margarina                      2319 registros
+crema de leche                 2438 registros
+manjar                         2615 registros
+postre                         2795 registros
+leche chocolatada              2942 registros
+pechuga de pollo               3036 registros
+trutro de pollo                3097 registros
+pollo entero                   3135 registros
+alitas de pollo                3175 registros
+filetitos de pollo             3257 registros
+carne molida                   3334 registros
+posta negra                    3348 registros
+lomo vetado                    3461 registros
+lomo liso                      3574 registros
+asiento                        3684 registros
+sobrecostilla                  3690 registros
+plateada                       3763 registros
+punta de ganso                 3777 registros
+carne para guisar              3929 registros
+chuleta de cerdo               3948 registros
+lomo de cerdo                  3992 registros
+costillar de cerdo             4021 registros
+pavo                           4103 registros
+pechuga de pavo                4170 registros
+hamburguesa                    4346 registros
+vienesas                       4478 registros
+longaniza                      4575 registros
+chorizo                        4685 registros
+jamon de pavo                  4721 registros
+jamon de cerdo                 4776 registros
+salame                         4872 registros
+tocino                         4952 registros
+salmon                         5065 registros
+merluza                        5134 registros
+reineta                        5187 registros
+atun                           5333 registros
+jurel                          5349 registros
+sardinas                       5367 registros
+camarones                      5454 registros
+choritos                       5506 registros
+arroz                          5684 registros
+fideos                         5844 registros
+spaghetti                      5911 registros
+tallarines                     6010 registros
+lentejas                       6077 registros
+porotos                        6209 registros
+garbanzos                      6265 registros
+arvejas partidas               6286 registros
+quinoa                         6343 registros
+avena                          6524 registros
+harina                         6668 registros
+azucar                         6863 registros
+endulzante                     7021 registros
+sal                            7217 registros
+aceite vegetal                 7268 registros
+aceite de oliva                7375 registros
+vinagre                        7469 registros
+salsa de tomate                7622 registros
+pure de tomate                 7634 registros
+mayonesa                       7799 registros
+ketchup                        7928 registros
+mostaza                        8036 registros
+caldo                          8186 registros
+sopa                           8360 registros
+cereal                         8548 registros
+granola                        8661 registros
+mantequilla de mani            8740 registros
+mermelada                      8916 registros
+miel                           9049 registros
+cafe                           9237 registros
+te                             9420 registros
+chocolate                      9624 registros
+galletas                       9818 registros
+pan de molde                   9970 registros
+pan integral                  10107 registros
+tortillas                     10242 registros
+pan pita                      10310 registros
+tostadas                      10379 registros
+galletas de arroz             10483 registros
+choclo                        10584 registros
+palmitos                      10641 registros
+aceitunas                     10746 registros
+champiñones en conserva       10836 registros
+duraznos en conserva          11016 registros
+salsa de soya                 11135 registros
+especias                      11251 registros
+polvo de hornear              11326 registros
+levadura                      11376 registros
+verduras congeladas           11584 registros
+papas prefritas               11659 registros
+frutillas congeladas          11713 registros
+pizza                         11840 registros
+empanadas                     11933 registros
+nuggets                       12047 registros
+helado                        12250 registros
+platano                       12321 registros
+manzana                       12515 registros
+naranja                       12709 registros
+mandarina                     12728 registros
+limon                         12886 registros
+palta                         12908 registros
+tomate                        13075 registros
+lechuga                       13121 registros
+zanahoria                     13183 registros
+cebolla                       13265 registros
+papa                          13461 registros
+brocoli                       13469 registros
+coliflor                      13478 registros
+zapallo italiano              13482 registros
+pimenton                      13563 registros
+pepino                        13582 registros
+espinaca                      13637 registros
+ajo                           13718 registros
+champiñon                     13807 registros
+frutilla                      14015 registros
+uva                           14072 registros
+pera                          14148 registros
+kiwi                          14174 registros
+pina                          14367 registros
+melon                         14386 registros
+betarraga                     14413 registros
+apio                          14431 registros
+repollo                       14454 registros
+camote                        14482 registros
+zapallo                       14543 registros
+nueces                        14628 registros
+almendras                     14796 registros
+mani                          14975 registros
+pasas                         15045 registros
+frutos secos                  15162 registros
+barra de cereal               15282 registros
+barra de proteina             15369 registros
+semillas de chia              15471 registros
+agua mineral                  15572 registros
+agua con gas                  15664 registros
+jugo                          15867 registros
+nectar                        16045 registros
+bebida zero                   16166 registros
+leche de almendras            16296 registros
+bebida de avena               16337 registros
+proteina whey                 16460 registros
+creatina                      16495 registros
+Páginas de producto Jumbo/Santa Isabel: 12 leídas hoy (8 con tabla nutricional); EAN conocidos 3738, tablas conocidas 2967
    códigos escaneados: error ConnectionError
 Códigos escaneados: 0; por buscar: 0
